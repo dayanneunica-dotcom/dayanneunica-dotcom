@@ -47,7 +47,7 @@ Formada em Martech, uno marketing digital com automação e LLMs para criar solu
 ## Formação
 
 - Bootcamp Martech e IA para Marketing, SoulCode Academy
-- Copywriting
+- Copywriting, Coraticum (concluído em 2024)
 - Foundations of Project Management, Google (Coursera)
 
 ## Experiência recente
