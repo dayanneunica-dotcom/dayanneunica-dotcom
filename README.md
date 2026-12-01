@@ -47,8 +47,9 @@ Formada em Martech, uno marketing digital com automação e LLMs para criar solu
 ## Formação
 
 - Bootcamp Martech e IA para Marketing, SoulCode Academy
+- Copywriting
 - Foundations of Project Management, Google (Coursera)
 
 ## Experiência recente
 
-- Vagazu: PM de product marketing (2024 a 2026)
+- Vagazu: projeto de estratégia e estratégia de lançamento, captura de usuários, página e oferta
